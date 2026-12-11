@@ -144,24 +144,24 @@ A dated snapshot of public project activity, refreshed daily from GitHub. Push d
 <a href="assets/generated/telemetry.json#gh-dark-mode-only">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/generated/telemetry-mobile.svg">
-    <img src="assets/generated/telemetry.svg" width="960" alt="Public snapshot: 11 source projects, 8 pushed in 90 days. Primary languages: TypeScript, Python, HTML, JavaScript. Refreshed 2026-12-10 17:18:33 UTC. Full snapshot follows as text.">
+    <img src="assets/generated/telemetry.svg" width="960" alt="Public snapshot: 12 source projects, 9 pushed in 90 days. Primary languages: Python, TypeScript, HTML, JavaScript. Refreshed 2026-12-11 18:41:41 UTC. Full snapshot follows as text.">
   </picture>
 </a>
 <a href="assets/generated/telemetry.json#gh-light-mode-only">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/generated/telemetry-mobile-light.svg">
-    <img src="assets/generated/telemetry-light.svg" width="960" alt="Public snapshot: 11 source projects, 8 pushed in 90 days. Primary languages: TypeScript, Python, HTML, JavaScript. Refreshed 2026-12-10 17:18:33 UTC. Full snapshot follows as text.">
+    <img src="assets/generated/telemetry-light.svg" width="960" alt="Public snapshot: 12 source projects, 9 pushed in 90 days. Primary languages: Python, TypeScript, HTML, JavaScript. Refreshed 2026-12-11 18:41:41 UTC. Full snapshot follows as text.">
   </picture>
 </a>
 
 <details>
 <summary>Read the snapshot and its scope</summary>
 
-**Snapshot:** 2026-12-10 17:18:33 UTC · **11 public source projects** · **8 pushed in the last 90 days**.<br>
-**Primary repository languages:** TypeScript, Python, HTML, JavaScript.
+**Snapshot:** 2026-12-11 18:41:41 UTC · **12 public source projects** · **9 pushed in the last 90 days**.<br>
+**Primary repository languages:** Python, TypeScript, HTML, JavaScript.
 
-- [VoltLedger](https://github.com/AnirudhShashikumar/VoltLedger) — last repository push: **2026-12-09 UTC**.
-- [MARTIAN](https://github.com/AnirudhShashikumar/MARTIAN) — last repository push: **2026-12-04 UTC**.
+- [LabShift-AI](https://github.com/AnirudhShashikumar/LabShift-AI) — last repository push: **2026-12-11 UTC**.
+- [VoltLedger](https://github.com/AnirudhShashikumar/VoltLedger) — last repository push: **2026-12-11 UTC**.
 
 Public, non-fork, non-archived, enabled, non-empty repositories owned by AnirudhShashikumar; profile repository excluded. Primary language means GitHub's repository classification, not proficiency. Counts include all qualifying projects; the profile features a curated subset. These figures are a dated snapshot, not a live availability indicator.
 
