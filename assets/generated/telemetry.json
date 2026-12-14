@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:41:14Z",
+  "generated_at": "2026-12-14T17:59:49Z",
   "source": "https://github.com/AnirudhShashikumar?tab=repositories",
   "api": "https://api.github.com/users/AnirudhShashikumar/repos",
   "scope": "Public, non-fork, non-archived, enabled, non-empty repositories owned by AnirudhShashikumar; profile repository excluded.",
@@ -7,8 +7,8 @@
   "public_project_count": 12,
   "recently_pushed_count": 8,
   "primary_languages": [
-    "Python",
     "TypeScript",
+    "Python",
     "HTML",
     "JavaScript"
   ],
@@ -16,8 +16,8 @@
     {
       "name": "VoltLedger",
       "url": "https://github.com/AnirudhShashikumar/VoltLedger",
-      "primary_language": "Python",
-      "pushed_at": "2026-12-13T11:55:18Z"
+      "primary_language": "HTML",
+      "pushed_at": "2026-12-14T07:49:14Z"
     },
     {
       "name": "LabShift-AI",
@@ -90,8 +90,8 @@
     {
       "name": "VoltLedger",
       "url": "https://github.com/AnirudhShashikumar/VoltLedger",
-      "primary_language": "Python",
-      "pushed_at": "2026-12-13T11:55:18Z"
+      "primary_language": "HTML",
+      "pushed_at": "2026-12-14T07:49:14Z"
     },
     {
       "name": "Yoga-website",
