@@ -144,24 +144,24 @@ A dated snapshot of public project activity, refreshed daily from GitHub. Push d
 <a href="assets/generated/telemetry.json#gh-dark-mode-only">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/generated/telemetry-mobile.svg">
-    <img src="assets/generated/telemetry.svg" width="960" alt="Public snapshot: 12 source projects, 8 pushed in 90 days. Primary languages: TypeScript, Python, HTML, JavaScript. Refreshed 2026-12-19 08:37:49 UTC. Full snapshot follows as text.">
+    <img src="assets/generated/telemetry.svg" width="960" alt="Public snapshot: 13 source projects, 8 pushed in 90 days. Primary languages: TypeScript, Python, HTML, JavaScript. Refreshed 2026-12-20 08:45:14 UTC. Full snapshot follows as text.">
   </picture>
 </a>
 <a href="assets/generated/telemetry.json#gh-light-mode-only">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/generated/telemetry-mobile-light.svg">
-    <img src="assets/generated/telemetry-light.svg" width="960" alt="Public snapshot: 12 source projects, 8 pushed in 90 days. Primary languages: TypeScript, Python, HTML, JavaScript. Refreshed 2026-12-19 08:37:49 UTC. Full snapshot follows as text.">
+    <img src="assets/generated/telemetry-light.svg" width="960" alt="Public snapshot: 13 source projects, 8 pushed in 90 days. Primary languages: TypeScript, Python, HTML, JavaScript. Refreshed 2026-12-20 08:45:14 UTC. Full snapshot follows as text.">
   </picture>
 </a>
 
 <details>
 <summary>Read the snapshot and its scope</summary>
 
-**Snapshot:** 2026-12-19 08:37:49 UTC · **12 public source projects** · **8 pushed in the last 90 days**.<br>
+**Snapshot:** 2026-12-20 08:45:14 UTC · **13 public source projects** · **8 pushed in the last 90 days**.<br>
 **Primary repository languages:** TypeScript, Python, HTML, JavaScript.
 
+- [FreeMaps](https://github.com/AnirudhShashikumar/FreeMaps) — last repository push: **2026-12-19 UTC**.
 - [VoltLedger](https://github.com/AnirudhShashikumar/VoltLedger) — last repository push: **2026-12-14 UTC**.
-- [LabShift-AI](https://github.com/AnirudhShashikumar/LabShift-AI) — last repository push: **2026-12-12 UTC**.
 
 Public, non-fork, non-archived, enabled, non-empty repositories owned by AnirudhShashikumar; profile repository excluded. Primary language means GitHub's repository classification, not proficiency. Counts include all qualifying projects; the profile features a curated subset. These figures are a dated snapshot, not a live availability indicator.
 
